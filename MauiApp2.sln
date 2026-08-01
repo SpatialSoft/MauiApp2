@@ -6,6 +6,12 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ClassLibrary1", "ClassLibra
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MauiLib1", "MauiLib1\MauiLib1.csproj", "{71661B63-2444-494A-BA60-146FA6B12385}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Klyk.Mobile", "..\..\..\..\Volumes\SSD\Projects\Klyk\Klyk.Mobile\Klyk.Mobile.csproj", "{CCEBC974-BC8A-44B2-850C-B3BE9FEBED0C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MountainMap.Mobile", "..\..\..\..\Volumes\SSD\Projects\MountainMap\MountainMap.Mobile\MountainMap.Mobile.csproj", "{CAAEFCFE-32A9-4CB7-8FA7-6F84D8E792AD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MountainMap.Data", "..\..\..\..\Volumes\SSD\Projects\MountainMap\MountainMap.Data\MountainMap.Data.csproj", "{9DCE0BC5-2982-418A-B115-360B79F07D31}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -24,5 +30,17 @@ Global
 		{71661B63-2444-494A-BA60-146FA6B12385}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{71661B63-2444-494A-BA60-146FA6B12385}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{71661B63-2444-494A-BA60-146FA6B12385}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CCEBC974-BC8A-44B2-850C-B3BE9FEBED0C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CCEBC974-BC8A-44B2-850C-B3BE9FEBED0C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CCEBC974-BC8A-44B2-850C-B3BE9FEBED0C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CCEBC974-BC8A-44B2-850C-B3BE9FEBED0C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CAAEFCFE-32A9-4CB7-8FA7-6F84D8E792AD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CAAEFCFE-32A9-4CB7-8FA7-6F84D8E792AD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CAAEFCFE-32A9-4CB7-8FA7-6F84D8E792AD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CAAEFCFE-32A9-4CB7-8FA7-6F84D8E792AD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9DCE0BC5-2982-418A-B115-360B79F07D31}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9DCE0BC5-2982-418A-B115-360B79F07D31}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9DCE0BC5-2982-418A-B115-360B79F07D31}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9DCE0BC5-2982-418A-B115-360B79F07D31}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal

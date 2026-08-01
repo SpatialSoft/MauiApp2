@@ -28,5 +28,16 @@
 	</array>
 	<key>XSAppIconAssets</key>
 	<string>Assets.xcassets/appicon.appiconset</string>
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>location</string>
+		<string>fetch</string>
+	</array>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>We use your location so you can keep track of your elevation and distance.</string>
+	<key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+	<string>We use your location so you can keep track of your elevation and distance.</string>
+	<key>NSLocationAlwaysUsageDescription</key>
+	<string>We use your location so you can keep track of your elevation and distance.</string>	
 </dict>
 </plist>
