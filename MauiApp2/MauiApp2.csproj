@@ -31,7 +31,7 @@
         <ApplicationTitle>MauiApp2</ApplicationTitle>
 
         <!-- App Identifier -->
-        <ApplicationId>com.companyname.mauiapp2</ApplicationId>
+        <ApplicationId>com.mountainmap.app.Alta</ApplicationId>
 
         <!-- Versions -->
         <ApplicationDisplayVersion>1.0</ApplicationDisplayVersion>
